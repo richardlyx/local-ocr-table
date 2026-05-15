@@ -1,0 +1,4 @@
+build/
+*.spec
+pyinstaller-work/
+.DS_Store
